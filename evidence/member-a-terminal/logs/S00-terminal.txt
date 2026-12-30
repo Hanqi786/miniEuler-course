@@ -1,0 +1,39 @@
+S00 | miniEuler course | actual terminal session
+
+$ uname -smr
+Linux 6.6.114.1-microsoft-standard-WSL2 x86_64
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+cmake version 3.28.3
+aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+GNU gdb (Ubuntu 15.1-1ubuntu1~24.04.1) 15.1
+
+$ sha256sum 03-qemu-labs.zip
+5edb3b8e66ebf3b2182e2d8949ad54681403bafcf9ce996493503a31fb8a6cd0  03-qemu-labs.zip
+
+$ cmake -S lab1/src -B out/s00-proof
+-- The C compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Configuring done (4.4s)
+-- Generating done (0.0s)
+
+$ cmake --build out/s00-proof --parallel 4
+[ 50%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 50%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+[ 50%] Built target bsp
+[ 75%] Building C object CMakeFiles/miniEuler.elf.dir/main.c.obj
+[100%] Linking C executable miniEuler.elf
+/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/ld: warning: miniEuler.elf has a LOAD segment with RWX permissions
+[100%] Built target miniEuler.elf
+
+$ ls -lh out/s00-proof/miniEuler.elf out/s00-proof/miniEuler.bin out/s00-proof/miniEuler.map
+-rwxr-xr-x 1 hq hq 129K Dec 30 19:40 out/s00-proof/miniEuler.bin
+-rwxr-xr-x 1 hq hq 199K Dec 30 19:40 out/s00-proof/miniEuler.elf
+-rw-r--r-- 1 hq hq 9.2K Dec 30 19:40 out/s00-proof/miniEuler.map
+
+$ aarch64-linux-gnu-readelf -h -lW out/s00-proof/miniEuler.elf
+  Class:                             ELF64
+  Machine:                           AArch64
+  Entry point address:               0x40200000
+  LOAD           0x010000 0x0000000040200000 0x0000000040200000 0x020178 0x020178 RWE 0x10000
+No INTERP program header

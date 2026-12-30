@@ -1,0 +1,30 @@
+S04 | miniEuler course | actual terminal session
+
+03 default lab4 | svc #0 twice, with x8=1 and x8=99
+
+$ gdb-multiarch -q -nx -batch out/capture-lab4/miniEuler.elf
+__text_start () at start.S:28
+Breakpoint 1 at 0x40202a84: file prt_exc.c, line 26.
+
+Breakpoint 1, OsExcHandleFromLowElEntry (excType=8, excRegs=0x40224b60) at prt_exc.c:26
+ESR=0x56000000 ELR=0x40200174 SPSR=0x0 x8=0x1 x0=0x402047c8
+0x402047c8 <Test_SVC_str>:	"Hello, my first system call!"
+
+Breakpoint 1, OsExcHandleFromLowElEntry (excType=8, excRegs=0x40224b60) at prt_exc.c:26
+ESR=0x56000000 ELR=0x4020017c SPSR=0x0 x8=0x63 x0=0x402047c8
+0x402047c8 <Test_SVC_str>:	"Hello, my first system call!"
+[Inferior 1 (process 1) detached]
+
+$ timeout 3s bash tools/qemu.sh out/capture-lab4/miniEuler.elf
+Catch a SVC call. ESR=56000000 EC=15 ELR=40200174 SPSR=0
+syscall number: 1, param 0: 0x402047c8
+Hello, my first system call!
+Catch a SVC call. ESR=56000000 EC=15 ELR=4020017c SPSR=0
+syscall number: 99, param 0: 0x402047c8
+Unimplemented syscall.
+
+$ aarch64-linux-gnu-objdump -d out/capture-lab4/miniEuler.elf
+    40200170:	d4000001 	svc	#0x0
+    40200174:	d2800c68 	mov	x8, #0x63                  	// #99
+    40200178:	d4000001 	svc	#0x0
+    4020017c:	14000000 	b	4020017c <EL0Entry+0x14>

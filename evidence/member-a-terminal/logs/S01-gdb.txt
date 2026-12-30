@@ -1,0 +1,10 @@
+__text_start () at start.S:28
+=> 0x40200000 <__text_start>:	mrs	x6, currentel
+Breakpoint 1 at 0x402000d8: file main.c, line 11.
+
+Breakpoint 1, main () at main.c:11
+pc             0x402000d8          0x402000d8 <main>
+sp             0x40220140          0x40220140
+Stack top (__os_sys_sp_end): 0x40220140
+0x40220148 <out_str>:	"AArch64 Bare Metal [OS-TEAM-A]\r\n"
+[Inferior 1 (process 1) detached]

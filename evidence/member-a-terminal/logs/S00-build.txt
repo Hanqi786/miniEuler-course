@@ -1,0 +1,7 @@
+[ 50%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 50%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+[ 50%] Built target bsp
+[ 75%] Building C object CMakeFiles/miniEuler.elf.dir/main.c.obj
+[100%] Linking C executable miniEuler.elf
+/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/ld: warning: miniEuler.elf has a LOAD segment with RWX permissions
+[100%] Built target miniEuler.elf

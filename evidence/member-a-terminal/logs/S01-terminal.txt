@@ -1,0 +1,31 @@
+S01 | miniEuler course | actual terminal session
+
+03 original marker OS-L1 / 03 temporary marker OS-TEAM-A
+
+$ timeout 3s bash tools/qemu.sh out/capture-lab1-default/miniEuler.elf
+AArch64 Bare Metal [OS-L1]
+UART suffix:  0d 0a
+8ce09b08c0ae2c001a0a52c54d19365a0dc004cf3a69571474125bd884e361bb  miniEuler.elf
+40d91b961f33bf9462e807aedea708d790a8af3ed2917d34d8d751f8182883b5  miniEuler.bin
+
+$ timeout 3s bash tools/qemu.sh out/capture-lab1-marker/miniEuler.elf
+AArch64 Bare Metal [OS-TEAM-A]
+UART suffix:  0d 0a
+37980dd96440b3cc4eef459dcedcedc365bd95d2b48c507734247ac467737070  miniEuler.elf
+675a7eddd7273cc77e5f9c6b98a8c9f1700819ae2a6f0f9e1e8d1dad6dd674c0  miniEuler.bin
+
+03 comparison build: initial instruction and main breakpoint
+
+$ gdb-multiarch -q -nx -batch out/capture-lab1-marker/miniEuler.elf
+__text_start () at start.S:28
+=> 0x40200000 <__text_start>:	mrs	x6, currentel
+Breakpoint 1 at 0x402000d8: file main.c, line 11.
+
+Breakpoint 1, main () at main.c:11
+pc             0x402000d8          0x402000d8 <main>
+sp             0x40220140          0x40220140
+Stack top (__os_sys_sp_end): 0x40220140
+0x40220148 <out_str>:	"AArch64 Bare Metal [OS-TEAM-A]\r\n"
+[Inferior 1 (process 1) detached]
+
+02 port UART suffix:  6c 00

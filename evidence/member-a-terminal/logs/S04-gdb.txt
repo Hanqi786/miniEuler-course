@@ -1,0 +1,11 @@
+__text_start () at start.S:28
+Breakpoint 1 at 0x40202a84: file prt_exc.c, line 26.
+
+Breakpoint 1, OsExcHandleFromLowElEntry (excType=8, excRegs=0x40224b60) at prt_exc.c:26
+ESR=0x56000000 ELR=0x40200174 SPSR=0x0 x8=0x1 x0=0x402047c8
+0x402047c8 <Test_SVC_str>:	"Hello, my first system call!"
+
+Breakpoint 1, OsExcHandleFromLowElEntry (excType=8, excRegs=0x40224b60) at prt_exc.c:26
+ESR=0x56000000 ELR=0x4020017c SPSR=0x0 x8=0x63 x0=0x402047c8
+0x402047c8 <Test_SVC_str>:	"Hello, my first system call!"
+[Inferior 1 (process 1) detached]

@@ -1,0 +1,17 @@
+S02 | miniEuler course | actual terminal session
+
+03 print experiment | inputs: 512 and 511 ASCII A characters
+
+$ timeout 3s bash tools/qemu.sh out/capture-lab2-512/miniEuler.elf
+
+Python byte count from serial: BEGIN> to <END
+Formats: b'formats: -7 42 2a OK\n\r'
+Input: 512 | Bytes from BEGIN> to <END: 511
+Return: b'<END rc=0\n\r'
+
+$ timeout 3s bash tools/qemu.sh out/capture-lab2-511/miniEuler.elf
+
+Python byte count from serial: BEGIN> to <END
+Formats: b'formats: -7 42 2a OK\n\r'
+Input: 511 | Bytes from BEGIN> to <END: 511
+Return: b'<END rc=0\n\r'
