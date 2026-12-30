@@ -1,0 +1,1 @@
+qemu-system-aarch64: info: dtb dumped to /mnt/d/OSpro/03-baseline-evidence/linux-run/virt.dtb. Exiting.

@@ -1,0 +1,169 @@
+?h38!
+Rh|@
+cin8
+KB<@
+Kc|@
+BX`x`
+(id8H
+TDh`8Di 8
+qA<@
+0123456789ABCDEF
+0123456789abcdef
+[uniproton]!
+            _       _ _____      _             _             _   _ _   _ _   _           
+  _ __ ___ (_)_ __ (_) ____|   _| | ___ _ __  | |__  _   _  | | | | \ | | | | | ___ _ __ 
+ | '_ ` _ \| | '_ \| |  _|| | | | |/ _ \ '__| | '_ \| | | | | |_| |  \| | | | |/ _ \ '__|
+ | | | | | | | | | | | |__| |_| | |  __/ |    | |_) | |_| | |  _  | |\  | |_| |  __/ |   
+ |_| |_| |_|_|_| |_|_|_____\__,_|_|\___|_|    |_.__/ \__, | |_| |_|_| \_|\___/ \___|_|   
+                                                     |___/                               
+Test PRT_Printf int format %d 
+formats: %d %u %x %s
+BEGIN>
+<END rc=%u
+(NULL)
+$res
+9!!I
+ $*(
+W1$7%0)(
+W1$7%0)(
+=====?K
+!!"#!!"!!!"!!"!!!!!!!!!"#!!!"""!!!!$!!!!!"!"!!$!!!#$
+l  .
+ << 
+J < J .
+ . <
+ . .
+~. J .
+n. J .  
+< J .
+< J .
+#  J .
+sample
+PRT_UartInit
+PRT_Printf
+unsigned char
+short unsigned int
+GNU C17 13.3.0 -mgeneral-regs-only -mno-outline-atomics -mlittle-endian -mabi=lp64 -g -g -Os -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -fasynchronous-unwind-tables -fstack-clash-protection
+main
+long long unsigned int
+long long int
+short int
+long double
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/bsp/start.S
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab2/bsp
+GNU AS 2.42
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/bsp/prt_reset_vector.S
+uintptr_t
+__gr_top
+vaList
+__gnuc_va_list
+buff
+vsnprintf_s
+__gr_offs
+uart_poll_send
+format
+TryPutc
+__va_list
+__vr_offs
+__vr_top
+__stack
+TryPrintf
+skip_atoi
+large_digits
+flags
+no_count
+divide
+small_digits
+sign
+base
+type
+strlen
+precision
+qualifier
+field_width
+size
+print_number
+precision_bak
+args
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/main.c
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab2
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/include
+prt_typedef.h
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab2/bsp
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/bsp
+start.S
+prt_reset_vector.S
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/bsp/print.c
+/usr/lib/gcc-cross/aarch64-linux-gnu/13/include
+stdarg.h
+stdint-gcc.h
+<built-in>
+/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/lab2/src/bsp/vsnprintf_s.c
+GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+start.S.obj
+Start
+OsEl2Entry
+OsEl2SwitchToEl1
+OsEnterReset
+main.c
+prt_reset_vector.S.obj
+DAIF_MASK
+EXITLOOP
+print.c
+vsnprintf_s.c
+print_number
+large_digits.1
+small_digits.0
+__os_sys_sp_end
+__text_start
+__rodata_end
+skip_atoi
+__bss_start__
+__os_per_cpu_start
+data_copy_start
+__os_text_end
+_llt_bss_end
+__bss_end__
+__rodata_start
+PRT_UartInit
+__data_end
+__os_text_start
+_stack_size
+__text_end
+main
+uart_poll_send
+_llt_bss_start
+vsnprintf_s
+TryPrintf
+TryPutc
+OsElxState
+PRT_Printf
+OsEnterMain
+strlen
+__os_unwind_table_start
+__os_unwind_table_end
+__data_start
+_heap_size
+__os_per_cpu_end
+.symtab
+.strtab
+.shstrtab
+.start_bspinit
+.start_text
+.text
+.rodata
+.eh_frame
+.heap
+.stack
+.percpu.data
+.bss
+.debug_info
+.debug_abbrev
+.debug_loclists
+.debug_aranges
+.debug_rnglists
+.debug_line
+.debug_str
+.debug_line_str
+.comment

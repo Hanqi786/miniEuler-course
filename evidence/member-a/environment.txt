@@ -1,0 +1,9 @@
+Linux 6.6.114.1-microsoft-standard-WSL2 x86_64
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+cmake version 3.28.3
+Python 3.12.3
+aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+GNU ld (GNU Binutils for Ubuntu) 2.42
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+GNU gdb (Ubuntu 15.1-1ubuntu1~24.04.1) 15.1
+Version: DTC 1.7.0

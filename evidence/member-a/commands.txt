@@ -1,0 +1,48 @@
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake -S lab1/src -B out/lab1
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake --build out/lab1 --parallel 4 --verbose
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-readelf -h -lW out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-objdump -d out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-strings out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab1] $ sha256sum miniEuler.elf miniEuler.bin
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 3 bash tools/qemu.sh out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ bash tools/qemu.sh out/lab1/miniEuler.elf -S -gdb tcp:127.0.0.1:52503
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 25 gdb-multiarch -q -nx -batch out/lab1/miniEuler.elf -ex 'target remote 127.0.0.1:52503' -ex 'x/i $pc' -ex 'break main' -ex continue -ex 'info registers pc sp' -ex 'p/x &__os_sys_sp_end' -ex 'x/s &out_str' -ex detach
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake -S lab1/src -B out/lab1
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake --build out/lab1 --parallel 4 --verbose
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-readelf -h -lW out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-objdump -d out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-strings out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab1] $ sha256sum miniEuler.elf miniEuler.bin
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 3 bash tools/qemu.sh out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ bash tools/qemu.sh out/lab1/miniEuler.elf -S -gdb tcp:127.0.0.1:52575
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 25 gdb-multiarch -q -nx -batch out/lab1/miniEuler.elf -ex 'target remote 127.0.0.1:52575' -ex 'x/i $pc' -ex 'break main' -ex continue -ex 'info registers pc sp' -ex 'p/x &__os_sys_sp_end' -ex 'x/s &out_str' -ex detach
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port] $ cmake -S lab1/src -B out/lab1
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port] $ cmake --build out/lab1 --parallel 4 --verbose
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port] $ aarch64-linux-gnu-readelf -h -lW out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port] $ aarch64-linux-gnu-objdump -d out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port] $ aarch64-linux-gnu-strings out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port/out/lab1] $ sha256sum miniEuler.elf miniEuler.bin
+[/home/hq/os-course-a-y0ni5g6h/02-qemu-port] $ timeout 3 bash tools/qemu.sh out/lab1/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake -S lab2/src -B out/lab2
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake --build out/lab2 --parallel 4 --verbose
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-readelf -h -lW out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-objdump -d out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-strings out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab2] $ sha256sum miniEuler.elf miniEuler.bin
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 3 bash tools/qemu.sh out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake -S lab2/src -B out/lab2
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake --build out/lab2 --parallel 4 --verbose
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-readelf -h -lW out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-objdump -d out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-strings out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab2] $ sha256sum miniEuler.elf miniEuler.bin
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 3 bash tools/qemu.sh out/lab2/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake -S lab4/src -B out/lab4
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ cmake --build out/lab4 --parallel 4 --verbose
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-readelf -h -lW out/lab4/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-objdump -d out/lab4/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ aarch64-linux-gnu-strings out/lab4/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs/out/lab4] $ sha256sum miniEuler.elf miniEuler.bin
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 3 bash tools/qemu.sh out/lab4/miniEuler.elf
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ bash tools/qemu.sh out/lab4/miniEuler.elf -S -gdb tcp:127.0.0.1:49835
+[/home/hq/os-course-a-y0ni5g6h/03-qemu-labs] $ timeout 25 gdb-multiarch -q -nx -batch out/lab4/miniEuler.elf -ex 'target remote 127.0.0.1:49835' -ex 'x/i $pc' -ex 'break OsExcHandleFromLowElEntry' -ex continue -ex 'p/x excRegs->esr' -ex 'p/x excRegs->elr' -ex 'p/x excRegs->spsr' -ex 'p/x excRegs->xregs[22]' -ex 'p/x excRegs->xregs[30]' -ex 'x/s excRegs->xregs[30]' -ex continue -ex 'p/x excRegs->esr' -ex 'p/x excRegs->elr' -ex 'p/x excRegs->spsr' -ex 'p/x excRegs->xregs[22]' -ex 'p/x excRegs->xregs[30]' -ex 'x/s excRegs->xregs[30]' -ex detach

@@ -1,0 +1,2 @@
+input=512, output=511, b'formats: -7 42 2a OK\n\r', b'<END rc=0\n\r'
+input=511, output=511, b'formats: -7 42 2a OK\n\r', b'<END rc=0\n\r'

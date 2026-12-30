@@ -1,0 +1,2 @@
+miniEuler.elf: OK
+miniEuler.bin: OK

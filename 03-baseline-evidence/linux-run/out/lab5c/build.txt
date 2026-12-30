@@ -1,0 +1,89 @@
+cmake -S lab5/src -B out/lab5c -DCONTROL=ON
+-- The C compiler identification is GNU 13.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/aarch64-linux-gnu-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/aarch64-linux-gnu-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (4.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c
+cmake --build out/lab5c --parallel 6 --verbose
+Change Dir: '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+
+Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile -j6
+/usr/bin/cmake -S/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src -B/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/CMakeFiles /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c//CMakeFiles/progress.marks
+/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+/usr/bin/gmake  -f kernel/hwi/CMakeFiles/hwi.dir/build.make kernel/hwi/CMakeFiles/hwi.dir/depend
+/usr/bin/gmake  -f bsp/CMakeFiles/bsp.dir/build.make bsp/CMakeFiles/bsp.dir/depend
+/usr/bin/gmake  -f kernel/tick/CMakeFiles/tick.dir/build.make kernel/tick/CMakeFiles/tick.dir/depend
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/kernel/hwi /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/hwi /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/hwi/CMakeFiles/hwi.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp/CMakeFiles/bsp.dir/DependInfo.cmake "--color="
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/kernel/tick /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/tick /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/tick/CMakeFiles/tick.dir/DependInfo.cmake "--color="
+Dependee "/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp/CMakeFiles/bsp.dir/DependInfo.cmake" is newer than depender "/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp/CMakeFiles/bsp.dir/depend.internal".
+Dependee "/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp/CMakeFiles/CMakeDirectoryInformation.cmake" is newer than depender "/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp/CMakeFiles/bsp.dir/depend.internal".
+Scanning dependencies of target bsp
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+/usr/bin/gmake  -f kernel/hwi/CMakeFiles/hwi.dir/build.make kernel/hwi/CMakeFiles/hwi.dir/build
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+/usr/bin/gmake  -f bsp/CMakeFiles/bsp.dir/build.make bsp/CMakeFiles/bsp.dir/build
+/usr/bin/gmake  -f kernel/tick/CMakeFiles/tick.dir/build.make kernel/tick/CMakeFiles/tick.dir/build
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+[  7%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gicr_init.c.obj
+[ 14%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 28%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gicd_init.c.obj
+[ 21%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/hwi && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT kernel/hwi/CMakeFiles/hwi.dir/prt_gicr_init.c.obj -MF CMakeFiles/hwi.dir/prt_gicr_init.c.obj.d -o CMakeFiles/hwi.dir/prt_gicr_init.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/kernel/hwi/prt_gicr_init.c
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -g -fno-pie -g -o CMakeFiles/bsp.dir/start.S.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/start.S
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/hwi && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT kernel/hwi/CMakeFiles/hwi.dir/prt_gicd_init.c.obj -MF CMakeFiles/hwi.dir/prt_gicd_init.c.obj.d -o CMakeFiles/hwi.dir/prt_gicd_init.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/kernel/hwi/prt_gicd_init.c
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -g -fno-pie -g -o CMakeFiles/bsp.dir/prt_reset_vector.S.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/prt_reset_vector.S
+[ 35%] Building C object kernel/tick/CMakeFiles/tick.dir/prt_tick.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/tick && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT kernel/tick/CMakeFiles/tick.dir/prt_tick.c.obj -MF CMakeFiles/tick.dir/prt_tick.c.obj.d -o CMakeFiles/tick.dir/prt_tick.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/kernel/tick/prt_tick.c
+[ 42%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gic_init.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/kernel/hwi && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT kernel/hwi/CMakeFiles/hwi.dir/prt_gic_init.c.obj -MF CMakeFiles/hwi.dir/prt_gic_init.c.obj.d -o CMakeFiles/hwi.dir/prt_gic_init.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/kernel/hwi/prt_gic_init.c
+[ 50%] Building C object bsp/CMakeFiles/bsp.dir/print.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT bsp/CMakeFiles/bsp.dir/print.c.obj -MF CMakeFiles/bsp.dir/print.c.obj.d -o CMakeFiles/bsp.dir/print.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/print.c
+[ 57%] Building C object bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj -MF CMakeFiles/bsp.dir/vsnprintf_s.c.obj.d -o CMakeFiles/bsp.dir/vsnprintf_s.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/vsnprintf_s.c
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+[ 57%] Built target tick
+[ 71%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_vector.S.obj
+[ 71%] Building C object bsp/CMakeFiles/bsp.dir/prt_exc.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -g -fno-pie -g -o CMakeFiles/bsp.dir/prt_vector.S.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/prt_vector.S
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT bsp/CMakeFiles/bsp.dir/prt_exc.c.obj -MF CMakeFiles/bsp.dir/prt_exc.c.obj.d -o CMakeFiles/bsp.dir/prt_exc.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/prt_exc.c
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+[ 78%] Building C object bsp/CMakeFiles/bsp.dir/hwi_init.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT bsp/CMakeFiles/bsp.dir/hwi_init.c.obj -MF CMakeFiles/bsp.dir/hwi_init.c.obj.d -o CMakeFiles/bsp.dir/hwi_init.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/hwi_init.c
+[ 78%] Built target hwi
+[ 85%] Building C object bsp/CMakeFiles/bsp.dir/timer.c.obj
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/bsp && /usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT bsp/CMakeFiles/bsp.dir/timer.c.obj -MF CMakeFiles/bsp.dir/timer.c.obj.d -o CMakeFiles/bsp.dir/timer.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp/timer.c
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+[ 85%] Built target bsp
+/usr/bin/gmake  -f CMakeFiles/miniEuler.elf.dir/build.make CMakeFiles/miniEuler.elf.dir/depend
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+cd /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c && /usr/bin/cmake -E cmake_depends "Unix Makefiles" /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/CMakeFiles/miniEuler.elf.dir/DependInfo.cmake "--color="
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+/usr/bin/gmake  -f CMakeFiles/miniEuler.elf.dir/build.make CMakeFiles/miniEuler.elf.dir/build
+gmake[2]: Entering directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+[ 92%] Building C object CMakeFiles/miniEuler.elf.dir/main.c.obj
+/usr/bin/aarch64-linux-gnu-gcc -DOS_TICK_PER_SECOND=500 -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/include -I/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/bsp -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -MD -MT CMakeFiles/miniEuler.elf.dir/main.c.obj -MF CMakeFiles/miniEuler.elf.dir/main.c.obj.d -o CMakeFiles/miniEuler.elf.dir/main.c.obj -c /home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/main.c
+[100%] Linking C executable miniEuler.elf
+/usr/bin/cmake -E cmake_link_script CMakeFiles/miniEuler.elf.dir/link.txt --verbose=1
+/usr/bin/aarch64-linux-gnu-gcc -Os -g -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -mgeneral-regs-only -mno-outline-atomics -g -nostdlib -static -no-pie -Wl,--build-id=none,-Map,miniEuler.map -T"/home/hq/os-course-03.68xoRR/03-qemu-labs/lab5/src/aarch64-kp.ld" CMakeFiles/miniEuler.elf.dir/main.c.obj bsp/CMakeFiles/bsp.dir/start.S.obj bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj bsp/CMakeFiles/bsp.dir/print.c.obj bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj bsp/CMakeFiles/bsp.dir/prt_vector.S.obj bsp/CMakeFiles/bsp.dir/prt_exc.c.obj bsp/CMakeFiles/bsp.dir/hwi_init.c.obj bsp/CMakeFiles/bsp.dir/timer.c.obj kernel/tick/CMakeFiles/tick.dir/prt_tick.c.obj kernel/hwi/CMakeFiles/hwi.dir/prt_gic_init.c.obj kernel/hwi/CMakeFiles/hwi.dir/prt_gicd_init.c.obj kernel/hwi/CMakeFiles/hwi.dir/prt_gicr_init.c.obj -o miniEuler.elf 
+/usr/lib/gcc-cross/aarch64-linux-gnu/13/../../../../aarch64-linux-gnu/bin/ld: warning: miniEuler.elf has a LOAD segment with RWX permissions
+/usr/bin/aarch64-linux-gnu-objcopy -O binary /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/miniEuler.elf /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/miniEuler.bin
+gmake[2]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+[100%] Built target miniEuler.elf
+gmake[1]: Leaving directory '/home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c'
+/usr/bin/cmake -E cmake_progress_start /home/hq/os-course-03.68xoRR/03-qemu-labs/out/lab5c/CMakeFiles 0
+

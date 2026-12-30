@@ -1,0 +1,83 @@
+AArch64 Bare Metal
+!!"#!!"!!!"!!"!!!!!!!!!"#!!!"""!!!!$!!!!!"!"#
+uintptr_t
+out_str
+unsigned char
+short unsigned int
+GNU C17 13.3.0 -mgeneral-regs-only -mno-outline-atomics -mlittle-endian -mabi=lp64 -g -g -Os -ffreestanding -fno-pie -fno-stack-protector -fno-strict-aliasing -fasynchronous-unwind-tables -fstack-clash-protection
+main
+long long unsigned int
+long long int
+short int
+long double
+length
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/lab1/src/bsp/start.S
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/out/lab1/bsp
+GNU AS 2.42
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/lab1/src/bsp/prt_reset_vector.S
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/out/lab1
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/lab1/src/main.c
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/lab1/src
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/lab1/src/include
+/usr/lib/gcc-cross/aarch64-linux-gnu/13/include
+prt_typedef.h
+stdint-gcc.h
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/out/lab1/bsp
+/home/hq/os-course-a-y0ni5g6h/02-qemu-port/lab1/src/bsp
+start.S
+prt_reset_vector.S
+GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+start.S.obj
+Start
+OsEl2Entry
+OsEl2SwitchToEl1
+OsEnterReset
+main.c
+prt_reset_vector.S.obj
+DAIF_MASK
+EXITLOOP
+__os_sys_sp_end
+__text_start
+__rodata_end
+__bss_start__
+__os_per_cpu_start
+data_copy_start
+__os_text_end
+_llt_bss_end
+__bss_end__
+__rodata_start
+__data_end
+__os_text_start
+_stack_size
+__text_end
+main
+out_str
+_llt_bss_start
+OsElxState
+OsEnterMain
+__os_unwind_table_start
+__os_unwind_table_end
+__data_start
+_heap_size
+__os_per_cpu_end
+.symtab
+.strtab
+.shstrtab
+.start_bspinit
+.start_text
+.text
+.rodata
+.eh_frame
+.heap
+.stack
+.percpu.data
+.bss
+.debug_info
+.debug_abbrev
+.debug_loclists
+.debug_aranges
+.debug_rnglists
+.debug_line
+.debug_str
+.debug_line_str
+.comment

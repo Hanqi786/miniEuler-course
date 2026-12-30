@@ -1,0 +1,15 @@
+**/out/
+!/03-baseline-evidence/linux-run/out/
+**/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/__pycache__/
+*.o
+*.obj
+*.elf
+*.map
+*.bin
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz

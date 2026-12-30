@@ -1,0 +1,13 @@
+--- a/lab2/src/main.c
++++ b/lab2/src/main.c
+@@ -20,8 +20,8 @@
+     PRT_Printf("Test PRT_Printf int format %d \n\n", 10);
+     PRT_Printf("formats: %d %u %x %s\n", -7, 42U, 0x2aU, "OK");
+     char sample[513];
+-    for (int i = 0; i < 512; ++i) sample[i] = 'A';
+-    sample[512] = '\0';
++    for (int i = 0; i < 511; ++i) sample[i] = 'A';
++    sample[511] = '\0';
+     PRT_Printf("BEGIN>");
+     U32 rc = PRT_Printf("%s", sample);
+     PRT_Printf("<END rc=%u\n", rc);

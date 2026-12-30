@@ -1,0 +1,11 @@
+--- a/lab1/src/main.c
++++ b/lab1/src/main.c
+@@ -2,7 +2,7 @@
+ 
+ #define UART_REG_WRITE(value, addr)  (*(volatile U32 *)((uintptr_t)addr) = (U32)value)
+ 
+-char out_str[] = "AArch64 Bare Metal [OS-L1]\r\n";
++char out_str[] = "AArch64 Bare Metal [OS-TEAM-A]\r\n";
+ 
+ S32 main(void)
+ {
